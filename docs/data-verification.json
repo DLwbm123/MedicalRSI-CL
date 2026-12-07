@@ -1,0 +1,42 @@
+{
+  "source_commit": "f3584ea1cd2919add8ae40c7738d25022e74b07a",
+  "verified_against": "upstream workflows, splits, task IDs, instruction/context and warmstart records",
+  "stages": [
+    {
+      "stage": 1,
+      "workflows": 6,
+      "train": 120,
+      "current": 60,
+      "seen": 60
+    },
+    {
+      "stage": 2,
+      "workflows": 6,
+      "train": 120,
+      "current": 60,
+      "seen": 120
+    },
+    {
+      "stage": 3,
+      "workflows": 7,
+      "train": 140,
+      "current": 70,
+      "seen": 190
+    },
+    {
+      "stage": 4,
+      "workflows": 7,
+      "train": 140,
+      "current": 70,
+      "seen": 260
+    }
+  ],
+  "unique_train": 520,
+  "unique_seen_test": 260,
+  "unique_ood_test": 60,
+  "quarantined_train_ids": 120,
+  "warmstart_original": 167,
+  "warmstart_stage_01": 43,
+  "train_seen_shared_patient_ids": 88,
+  "within_workflow_patient_overlap": 0
+}
