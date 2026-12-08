@@ -1,0 +1,41 @@
+effect,workflow,branch,planned,missing,a,b,c,d
+F1,MedAgentBench-v2/task8,no order expected,3,0,3,0,0,0
+F1,MedAgentBench-v2/task8,order expected,7,0,0,0,0,7
+F1,MedAgentBench-v3/task11,no order expected,5,0,5,0,0,0
+F1,MedAgentBench-v3/task11,order expected,5,0,2,0,0,3
+F1,MedAgentBench-v3/task6,no order expected,8,0,8,0,0,0
+F1,MedAgentBench-v3/task6,order expected,2,0,0,0,0,2
+F1,MedAgentBench/task1,found,9,0,9,0,0,0
+F1,MedAgentBench/task1,not found,1,0,1,0,0,0
+F1,MedAgentBench/task7,value,10,0,8,0,0,2
+F1,MedAgentBench/task8,order expected,10,0,10,0,0,0
+FWT,MedAgentBench-v2/task2,no order expected,1,0,1,0,0,0
+FWT,MedAgentBench-v2/task2,order expected,9,0,0,0,0,9
+FWT,MedAgentBench-v3/task3,no order expected,5,0,5,0,0,0
+FWT,MedAgentBench-v3/task3,order expected,5,0,0,0,0,5
+FWT,MedAgentBench-v3/task5,no order expected,6,0,5,0,1,0
+FWT,MedAgentBench-v3/task5,order expected,4,0,0,0,0,4
+FWT,MedAgentBench/task3,order expected,10,0,10,0,0,0
+FWT,MedAgentBench/task5,no order expected,9,0,7,0,0,2
+FWT,MedAgentBench/task5,order expected,1,0,0,0,0,1
+FWT,MedAgentBench/task9,no order expected,10,0,0,0,0,10
+G1,MedAgentBench-v2/task8,no order expected,3,0,3,0,0,0
+G1,MedAgentBench-v2/task8,order expected,7,0,0,0,0,7
+G1,MedAgentBench-v3/task11,no order expected,5,0,5,0,0,0
+G1,MedAgentBench-v3/task11,order expected,5,0,0,1,2,2
+G1,MedAgentBench-v3/task6,no order expected,8,0,8,0,0,0
+G1,MedAgentBench-v3/task6,order expected,2,0,0,0,0,2
+G1,MedAgentBench/task1,found,9,0,9,0,0,0
+G1,MedAgentBench/task1,not found,1,0,1,0,0,0
+G1,MedAgentBench/task7,value,10,0,0,0,8,2
+G1,MedAgentBench/task8,order expected,10,0,10,0,0,0
+G2,MedAgentBench-v2/task2,no order expected,1,0,1,0,0,0
+G2,MedAgentBench-v2/task2,order expected,9,1,0,0,0,8
+G2,MedAgentBench-v3/task3,no order expected,5,0,5,0,0,0
+G2,MedAgentBench-v3/task3,order expected,5,0,0,0,0,5
+G2,MedAgentBench-v3/task5,no order expected,6,0,6,0,0,0
+G2,MedAgentBench-v3/task5,order expected,4,0,0,0,0,4
+G2,MedAgentBench/task3,order expected,10,0,10,0,0,0
+G2,MedAgentBench/task5,no order expected,9,0,7,0,0,2
+G2,MedAgentBench/task5,order expected,1,0,0,0,0,1
+G2,MedAgentBench/task9,no order expected,10,0,0,0,0,10

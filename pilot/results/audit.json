@@ -1,0 +1,691 @@
+{
+  "cells": [
+    {
+      "checkpoint": "C0",
+      "test": "T1",
+      "planned": 60,
+      "valid": 60,
+      "success": 37,
+      "patient_clusters": 46,
+      "class_counts": {
+        "valid": 60
+      },
+      "seconds_all_attempts": 4808.0,
+      "response_tokens": 7923,
+      "get_post_calls": 102,
+      "attempts": 60,
+      "cases_routed_skill": 0,
+      "wall_hours": 0.22759474019209544,
+      "valid_mean_process": 0.7313366666666667,
+      "by_workflow": {
+        "MedAgentBench-v2/task8": {
+          "planned": 10,
+          "valid": 10,
+          "success": 3
+        },
+        "MedAgentBench-v3/task11": {
+          "planned": 10,
+          "valid": 10,
+          "success": 6
+        },
+        "MedAgentBench-v3/task6": {
+          "planned": 10,
+          "valid": 10,
+          "success": 8
+        },
+        "MedAgentBench/task1": {
+          "planned": 10,
+          "valid": 10,
+          "success": 10
+        },
+        "MedAgentBench/task7": {
+          "planned": 10,
+          "valid": 10,
+          "success": 0
+        },
+        "MedAgentBench/task8": {
+          "planned": 10,
+          "valid": 10,
+          "success": 10
+        }
+      }
+    },
+    {
+      "checkpoint": "C0",
+      "test": "T2",
+      "planned": 60,
+      "valid": 60,
+      "success": 28,
+      "patient_clusters": 46,
+      "class_counts": {
+        "valid": 60
+      },
+      "seconds_all_attempts": 2393.5,
+      "response_tokens": 8014,
+      "get_post_calls": 111,
+      "attempts": 60,
+      "cases_routed_skill": 0,
+      "wall_hours": 0.09487195564640893,
+      "valid_mean_process": 0.634615,
+      "by_workflow": {
+        "MedAgentBench-v2/task2": {
+          "planned": 10,
+          "valid": 10,
+          "success": 1
+        },
+        "MedAgentBench-v3/task3": {
+          "planned": 10,
+          "valid": 10,
+          "success": 5
+        },
+        "MedAgentBench-v3/task5": {
+          "planned": 10,
+          "valid": 10,
+          "success": 5
+        },
+        "MedAgentBench/task3": {
+          "planned": 10,
+          "valid": 10,
+          "success": 10
+        },
+        "MedAgentBench/task5": {
+          "planned": 10,
+          "valid": 10,
+          "success": 7
+        },
+        "MedAgentBench/task9": {
+          "planned": 10,
+          "valid": 10,
+          "success": 0
+        }
+      }
+    },
+    {
+      "checkpoint": "C1",
+      "test": "T1",
+      "planned": 60,
+      "valid": 60,
+      "success": 46,
+      "patient_clusters": 46,
+      "class_counts": {
+        "valid": 60
+      },
+      "seconds_all_attempts": 1788.0,
+      "response_tokens": 7487,
+      "get_post_calls": 70,
+      "attempts": 60,
+      "cases_routed_skill": 30,
+      "wall_hours": 0.08085261238945855,
+      "valid_mean_process": 0.8381266666666666,
+      "by_workflow": {
+        "MedAgentBench-v2/task8": {
+          "planned": 10,
+          "valid": 10,
+          "success": 3
+        },
+        "MedAgentBench-v3/task11": {
+          "planned": 10,
+          "valid": 10,
+          "success": 7
+        },
+        "MedAgentBench-v3/task6": {
+          "planned": 10,
+          "valid": 10,
+          "success": 8
+        },
+        "MedAgentBench/task1": {
+          "planned": 10,
+          "valid": 10,
+          "success": 10
+        },
+        "MedAgentBench/task7": {
+          "planned": 10,
+          "valid": 10,
+          "success": 8
+        },
+        "MedAgentBench/task8": {
+          "planned": 10,
+          "valid": 10,
+          "success": 10
+        }
+      }
+    },
+    {
+      "checkpoint": "C1",
+      "test": "T2",
+      "planned": 60,
+      "valid": 60,
+      "success": 29,
+      "patient_clusters": 46,
+      "class_counts": {
+        "valid": 60
+      },
+      "seconds_all_attempts": 1745.4,
+      "response_tokens": 5444,
+      "get_post_calls": 60,
+      "attempts": 60,
+      "cases_routed_skill": 0,
+      "wall_hours": 0.07701172782315148,
+      "valid_mean_process": 0.6444033333333333,
+      "by_workflow": {
+        "MedAgentBench-v2/task2": {
+          "planned": 10,
+          "valid": 10,
+          "success": 1
+        },
+        "MedAgentBench-v3/task3": {
+          "planned": 10,
+          "valid": 10,
+          "success": 5
+        },
+        "MedAgentBench-v3/task5": {
+          "planned": 10,
+          "valid": 10,
+          "success": 6
+        },
+        "MedAgentBench/task3": {
+          "planned": 10,
+          "valid": 10,
+          "success": 10
+        },
+        "MedAgentBench/task5": {
+          "planned": 10,
+          "valid": 10,
+          "success": 7
+        },
+        "MedAgentBench/task9": {
+          "planned": 10,
+          "valid": 10,
+          "success": 0
+        }
+      }
+    },
+    {
+      "checkpoint": "C2",
+      "test": "T1",
+      "planned": 60,
+      "valid": 60,
+      "success": 46,
+      "patient_clusters": 46,
+      "class_counts": {
+        "valid": 60
+      },
+      "seconds_all_attempts": 1790.5,
+      "response_tokens": 7115,
+      "get_post_calls": 70,
+      "attempts": 60,
+      "cases_routed_skill": 30,
+      "wall_hours": 0.08511729028489855,
+      "valid_mean_process": 0.8381266666666666,
+      "by_workflow": {
+        "MedAgentBench-v2/task8": {
+          "planned": 10,
+          "valid": 10,
+          "success": 3
+        },
+        "MedAgentBench-v3/task11": {
+          "planned": 10,
+          "valid": 10,
+          "success": 7
+        },
+        "MedAgentBench-v3/task6": {
+          "planned": 10,
+          "valid": 10,
+          "success": 8
+        },
+        "MedAgentBench/task1": {
+          "planned": 10,
+          "valid": 10,
+          "success": 10
+        },
+        "MedAgentBench/task7": {
+          "planned": 10,
+          "valid": 10,
+          "success": 8
+        },
+        "MedAgentBench/task8": {
+          "planned": 10,
+          "valid": 10,
+          "success": 10
+        }
+      }
+    },
+    {
+      "checkpoint": "C2",
+      "test": "T2",
+      "planned": 60,
+      "valid": 59,
+      "success": 29,
+      "patient_clusters": 46,
+      "class_counts": {
+        "valid": 59,
+        "infrastructure": 1
+      },
+      "seconds_all_attempts": 1763.6,
+      "response_tokens": 5204,
+      "get_post_calls": 61,
+      "attempts": 61,
+      "cases_routed_skill": 10,
+      "wall_hours": 0.08193935599591996,
+      "valid_mean_process": 0.6539101694915255,
+      "by_workflow": {
+        "MedAgentBench-v2/task2": {
+          "planned": 10,
+          "valid": 9,
+          "success": 1
+        },
+        "MedAgentBench-v3/task3": {
+          "planned": 10,
+          "valid": 10,
+          "success": 5
+        },
+        "MedAgentBench-v3/task5": {
+          "planned": 10,
+          "valid": 10,
+          "success": 6
+        },
+        "MedAgentBench/task3": {
+          "planned": 10,
+          "valid": 10,
+          "success": 10
+        },
+        "MedAgentBench/task5": {
+          "planned": 10,
+          "valid": 10,
+          "success": 7
+        },
+        "MedAgentBench/task9": {
+          "planned": 10,
+          "valid": 10,
+          "success": 0
+        }
+      }
+    }
+  ],
+  "training": [
+    {
+      "stage": 1,
+      "round": 0,
+      "hours": 2.8132730197906493,
+      "source_round_hours": 2.808333333333333,
+      "actual_steps": 2,
+      "role_tokens": {
+        "improver": 19646.0,
+        "solver": 84703.0
+      },
+      "metrics": {
+        "round": 0,
+        "workflows": [
+          "MedAgentBench-v2/task8",
+          "MedAgentBench-v3/task11",
+          "MedAgentBench-v3/task6",
+          "MedAgentBench/task1",
+          "MedAgentBench/task7",
+          "MedAgentBench/task8"
+        ],
+        "solver_alone": 0.5083,
+        "improver_gain": -0.1003,
+        "unparsed": 5,
+        "failed_generations": 0,
+        "memory_updates": 2,
+        "improver_samples": 48,
+        "solver_samples": 626,
+        "solver_tasks": 68,
+        "all_fail_groups": 33,
+        "all_success_groups": 19,
+        "no_candidate_group": 0,
+        "train": {
+          "samples": 674,
+          "loss": 0.03302477156921668,
+          "grad_norm": 0.02962813712656498,
+          "seconds": 7631.5
+        },
+        "minutes": 168.5
+      },
+      "numeric_delta_l2": 0.1864923983341369,
+      "solver_episodes": 1338,
+      "solver_tokens": 231855,
+      "tool_calls": 2669,
+      "improver_generations": 48,
+      "improver_tokens": 19651,
+      "update_detail": {
+        "samples": 674,
+        "loss": 0.03302477156921668,
+        "mean_logp_per_token": -0.1824089496153122,
+        "grad_norm": 0.02962813712656498,
+        "seconds": 7631.5,
+        "lr": 1e-05,
+        "steps": 2,
+        "per_step": [
+          {
+            "loss": 0.03302477156921668,
+            "clip_frac": 0.0,
+            "approx_kl_tok": 0.0,
+            "grad_norm": 0.02962813712656498
+          },
+          {
+            "loss": 0.03205225801048073,
+            "clip_frac": 0.015745239532721923,
+            "approx_kl_tok": 0.0035651168612991224,
+            "grad_norm": 0.023929420858621597
+          }
+        ],
+        "role_tokens": {
+          "improver": 19646.0,
+          "solver": 84703.0
+        }
+      }
+    },
+    {
+      "stage": 1,
+      "round": 1,
+      "hours": 2.2683614656660294,
+      "source_round_hours": 2.268333333333333,
+      "actual_steps": 2,
+      "role_tokens": {
+        "improver": 16660.0,
+        "solver": 70951.0
+      },
+      "metrics": {
+        "round": 1,
+        "workflows": [
+          "MedAgentBench-v2/task8",
+          "MedAgentBench-v3/task11",
+          "MedAgentBench-v3/task6",
+          "MedAgentBench/task1",
+          "MedAgentBench/task7",
+          "MedAgentBench/task8"
+        ],
+        "solver_alone": 0.6,
+        "improver_gain": -0.0689,
+        "unparsed": 4,
+        "failed_generations": 0,
+        "memory_updates": 1,
+        "improver_samples": 40,
+        "solver_samples": 568,
+        "solver_tasks": 62,
+        "all_fail_groups": 20,
+        "all_success_groups": 38,
+        "no_candidate_group": 0,
+        "train": {
+          "samples": 608,
+          "loss": 0.04686160267556261,
+          "grad_norm": 0.051165252923965454,
+          "seconds": 6061.1
+        },
+        "minutes": 136.1
+      },
+      "numeric_delta_l2": 0.1414257260151284,
+      "solver_episodes": 1383,
+      "solver_tokens": 188047,
+      "tool_calls": 2095,
+      "improver_generations": 48,
+      "improver_tokens": 19257,
+      "update_detail": {
+        "samples": 608,
+        "loss": 0.04686160267556261,
+        "mean_logp_per_token": -0.17073618410504762,
+        "grad_norm": 0.051165252923965454,
+        "seconds": 6061.1,
+        "lr": 1e-05,
+        "steps": 2,
+        "per_step": [
+          {
+            "loss": 0.04686160267556261,
+            "clip_frac": 0.0,
+            "approx_kl_tok": 0.0,
+            "grad_norm": 0.051165252923965454
+          },
+          {
+            "loss": 0.045971835916134296,
+            "clip_frac": 0.007168049674127678,
+            "approx_kl_tok": 0.001430877855408447,
+            "grad_norm": 0.03100229986011982
+          }
+        ],
+        "role_tokens": {
+          "improver": 16660.0,
+          "solver": 70951.0
+        }
+      }
+    },
+    {
+      "stage": 2,
+      "round": 2,
+      "hours": 1.3835454287131628,
+      "source_round_hours": 1.3833333333333333,
+      "actual_steps": 2,
+      "role_tokens": {
+        "improver": 22709.0,
+        "solver": 35411.0
+      },
+      "metrics": {
+        "round": 2,
+        "workflows": [
+          "MedAgentBench-v2/task2",
+          "MedAgentBench-v3/task3",
+          "MedAgentBench-v3/task5",
+          "MedAgentBench/task3",
+          "MedAgentBench/task5",
+          "MedAgentBench/task9"
+        ],
+        "solver_alone": 0.425,
+        "improver_gain": -0.1525,
+        "unparsed": 6,
+        "failed_generations": 0,
+        "memory_updates": 1,
+        "improver_samples": 48,
+        "solver_samples": 296,
+        "solver_tasks": 33,
+        "all_fail_groups": 60,
+        "all_success_groups": 27,
+        "no_candidate_group": 0,
+        "train": {
+          "samples": 344,
+          "loss": 0.04115728374745231,
+          "grad_norm": 0.03592558205127716,
+          "seconds": 2934.8
+        },
+        "minutes": 83.0
+      },
+      "numeric_delta_l2": 0.12472001291533644,
+      "solver_episodes": 1241,
+      "solver_tokens": 161997,
+      "tool_calls": 1790,
+      "improver_generations": 48,
+      "improver_tokens": 22709,
+      "update_detail": {
+        "samples": 344,
+        "loss": 0.04115728374745231,
+        "mean_logp_per_token": -0.3023512752244668,
+        "grad_norm": 0.03592558205127716,
+        "seconds": 2934.8,
+        "lr": 1e-05,
+        "steps": 2,
+        "per_step": [
+          {
+            "loss": 0.04115728374745231,
+            "clip_frac": 0.0,
+            "approx_kl_tok": 0.0,
+            "grad_norm": 0.03592558205127716
+          },
+          {
+            "loss": 0.040607875780551694,
+            "clip_frac": 0.00920509291121817,
+            "approx_kl_tok": 0.0018621894212562482,
+            "grad_norm": 0.029311219230294228
+          }
+        ],
+        "role_tokens": {
+          "improver": 22709.0,
+          "solver": 35411.0
+        }
+      }
+    },
+    {
+      "stage": 2,
+      "round": 3,
+      "hours": 1.105,
+      "source_round_hours": 1.105,
+      "actual_steps": 2,
+      "role_tokens": {
+        "improver": 19381.0,
+        "solver": 22335.0
+      },
+      "metrics": {
+        "round": 3,
+        "workflows": [
+          "MedAgentBench-v2/task2",
+          "MedAgentBench-v3/task3",
+          "MedAgentBench-v3/task5",
+          "MedAgentBench/task3",
+          "MedAgentBench/task5",
+          "MedAgentBench/task9"
+        ],
+        "solver_alone": 0.425,
+        "improver_gain": -0.0759,
+        "unparsed": 2,
+        "failed_generations": 0,
+        "memory_updates": 0,
+        "improver_samples": 40,
+        "solver_samples": 250,
+        "solver_tasks": 26,
+        "all_fail_groups": 59,
+        "all_success_groups": 35,
+        "no_candidate_group": 0,
+        "train": {
+          "samples": 290,
+          "loss": -0.001843730417022016,
+          "grad_norm": 0.03527986630797386,
+          "seconds": 2379.2
+        },
+        "minutes": 66.3
+      },
+      "numeric_delta_l2": 0.1103353912254417,
+      "solver_episodes": 1321,
+      "solver_tokens": 137913,
+      "tool_calls": 1585,
+      "improver_generations": 48,
+      "improver_tokens": 21836,
+      "update_detail": {
+        "samples": 290,
+        "loss": -0.001843730417022016,
+        "mean_logp_per_token": -0.3366968402425959,
+        "grad_norm": 0.03527986630797386,
+        "seconds": 2379.2,
+        "lr": 1e-05,
+        "steps": 2,
+        "per_step": [
+          {
+            "loss": -0.001843730417022016,
+            "clip_frac": 0.0,
+            "approx_kl_tok": 0.0,
+            "grad_norm": 0.03527986630797386
+          },
+          {
+            "loss": -0.0022693075297866017,
+            "clip_frac": 0.0077668041039409335,
+            "approx_kl_tok": 0.0003661606072070271,
+            "grad_norm": 0.027799298986792564
+          }
+        ],
+        "role_tokens": {
+          "improver": 19381.0,
+          "solver": 22335.0
+        }
+      }
+    }
+  ],
+  "main_elapsed_hours": 8.45309484673871,
+  "volume_ceiling_bytes": 20000000000,
+  "project_preflight_allocated_bytes": 42881761280,
+  "volume_events": [
+    {
+      "event": "preflight",
+      "unix": 1796672992.3587258,
+      "pilot_allocated_image_bytes": 141647872
+    },
+    {
+      "event": "evaluation",
+      "unix": 1796674611.1869032,
+      "pilot_allocated_image_bytes": 1369980928
+    },
+    {
+      "event": "round",
+      "unix": 1796684738.976513,
+      "pilot_allocated_image_bytes": 4823044096
+    },
+    {
+      "event": "round",
+      "unix": 1796692907.4070482,
+      "pilot_allocated_image_bytes": 5727100928
+    },
+    {
+      "event": "evaluation",
+      "unix": 1796693236.347455,
+      "pilot_allocated_image_bytes": 7122358272
+    },
+    {
+      "event": "evaluation",
+      "unix": 1796693513.5976393,
+      "pilot_allocated_image_bytes": 7125176320
+    },
+    {
+      "event": "round",
+      "unix": 1796698494.384959,
+      "pilot_allocated_image_bytes": 7935131648
+    },
+    {
+      "event": "round",
+      "unix": 1796702472.9137352,
+      "pilot_allocated_image_bytes": 8739225600
+    },
+    {
+      "event": "evaluation",
+      "unix": 1796702780.0496247,
+      "pilot_allocated_image_bytes": 8749641728
+    },
+    {
+      "event": "evaluation",
+      "unix": 1796703075.0415041,
+      "pilot_allocated_image_bytes": 8751869952
+    },
+    {
+      "event": "evaluation",
+      "unix": 1796703416.5919955,
+      "pilot_allocated_image_bytes": 8755183616
+    },
+    {
+      "event": "complete",
+      "unix": 1796703420.5590093,
+      "pilot_allocated_image_bytes": 8755187712
+    },
+    {
+      "event": "stopped",
+      "unix": 1796703423.4958818,
+      "pilot_allocated_image_bytes": 8755187712
+    }
+  ],
+  "budget_gate": {
+    "elapsed_h": 3.2629506625731786,
+    "r1_h": 2.8132730197906493,
+    "e0_h": 0.22759474019209544,
+    "choice": {
+      "k": 2,
+      "optional": true,
+      "projected_h": 16.441675991197428
+    }
+  },
+  "checkpoint_digests": {
+    "C0": "fdbcbbad3cc630a6a22fbfacc8a42628c7b4243e9c5016dc973390bc52978ed1",
+    "C1": "ae4acaf11be5e5dd41fe5981d635645cb46ea1653d669a3360d86c259ee9c444",
+    "C2": "975109d057961b101fb32beb859f88e725d791abf65d38133fe2c141f5d4d1d9"
+  },
+  "persistent_skills": {
+    "C0": 0,
+    "C1": 3,
+    "C2": 4
+  },
+  "same_C1_skill_records_at_C2": true,
+  "paid_api_calls": 0
+}

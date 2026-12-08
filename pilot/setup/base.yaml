@@ -1,0 +1,70 @@
+run_dir: work/output
+model:
+  path: weights
+  name: engine
+  label: Qwen3.5-9B
+  vllm_args:
+  - --reasoning-parser
+  - qwen3
+  - --language-model-only
+  max_lora_rank: 64
+  encoding: qwen
+env:
+  name: medagentbench
+  data_dir: src/data/medagentbench
+  fhir_url: http://127.0.0.1:19844/fhir/
+  fhir_snapshot: records/snapshot
+  database: ''
+runtime:
+  gpus:
+  - 4
+  - 5
+  ports:
+  - 19841
+  - 19842
+  max_model_len: 65536
+  gpu_memory_utilization: 0.88
+  concurrency: 75
+  episode_timeout: 600
+  vllm: vllm
+  torchrun: python -m torch.distributed.run
+  env:
+    NCCL_P2P_DISABLE: '1'
+train:
+  init_adapter: work/initial
+  rounds: 10
+  workflows_per_round: 13
+  candidates: 8
+  new_candidates: 4
+  solver_attempts: 8
+  solver_alone_attempts: 2
+  temperature: 1.0
+  top_p: 0.95
+  memory_margin: 0.03
+  lr: 1.0e-05
+  steps: 2
+  clip_low: 0.2
+  clip_high: 0.28
+  max_len: 32768
+test:
+  candidates: 16
+  references: 3
+  temperature: 0.7
+  top_p: 0.8
+warmstart:
+  data: examples.jsonl
+  teacher_model: ''
+  teacher_url: https://api.openai.com/v1
+  teacher_reasoning_effort: medium
+  candidates: 16
+  min_gain: 2
+  gain_window: 3
+  keep: 12
+  keep_no_harm: 4
+  epochs: 3
+  lr: 0.0001
+  batch: 16
+  lora_rank: 64
+  lora_alpha: 128
+  lora_dropout: 0.05
+  max_len: 36864

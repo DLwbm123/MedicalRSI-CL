@@ -1,0 +1,782 @@
+{
+  "effects": {
+    "G1": {
+      "a": 36,
+      "b": 1,
+      "c": 10,
+      "d": 13,
+      "N": 60,
+      "total": 60,
+      "missing": 0,
+      "net_cases": 9,
+      "estimate": 0.15,
+      "losing_old": 0.02702702702702703,
+      "improving_failures": 0.43478260869565216,
+      "churn": 0.18333333333333332,
+      "missing_bounds": [
+        0.15,
+        0.15
+      ],
+      "ci95": [
+        -0.02738187313125645,
+        0.30231331240459214
+      ],
+      "patient_bootstrap95": [
+        0.05084745762711865,
+        0.25
+      ],
+      "per_workflow": {
+        "MedAgentBench-v2/task8": {
+          "a": 3,
+          "b": 0,
+          "c": 0,
+          "d": 7,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 0,
+          "estimate": 0.0,
+          "losing_old": 0.0,
+          "improving_failures": 0.0,
+          "churn": 0.0,
+          "missing_bounds": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            -0.3548049878517842,
+            0.3548049878517842
+          ],
+          "patient_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "MedAgentBench-v3/task11": {
+          "a": 5,
+          "b": 1,
+          "c": 2,
+          "d": 2,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 1,
+          "estimate": 0.1,
+          "losing_old": 0.16666666666666666,
+          "improving_failures": 0.5,
+          "churn": 0.3,
+          "missing_bounds": [
+            0.1,
+            0.1
+          ],
+          "ci95": [
+            -0.47317450465922467,
+            0.5977819260307433
+          ],
+          "patient_bootstrap95": [
+            -0.2,
+            0.4
+          ]
+        },
+        "MedAgentBench-v3/task6": {
+          "a": 8,
+          "b": 0,
+          "c": 0,
+          "d": 2,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 0,
+          "estimate": 0.0,
+          "losing_old": 0.0,
+          "improving_failures": 0.0,
+          "churn": 0.0,
+          "missing_bounds": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            -0.3548049878517842,
+            0.3548049878517842
+          ],
+          "patient_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "MedAgentBench/task1": {
+          "a": 10,
+          "b": 0,
+          "c": 0,
+          "d": 0,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 0,
+          "estimate": 0.0,
+          "losing_old": 0.0,
+          "improving_failures": null,
+          "churn": 0.0,
+          "missing_bounds": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            -0.3548049878517842,
+            0.3548049878517842
+          ],
+          "patient_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "MedAgentBench/task7": {
+          "a": 0,
+          "b": 0,
+          "c": 8,
+          "d": 2,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 8,
+          "estimate": 0.8,
+          "losing_old": null,
+          "improving_failures": 0.8,
+          "churn": 0.8,
+          "missing_bounds": [
+            0.8,
+            0.8
+          ],
+          "ci95": [
+            0.046155998693985345,
+            0.9825383987037725
+          ],
+          "patient_bootstrap95": [
+            0.5,
+            1.0
+          ]
+        },
+        "MedAgentBench/task8": {
+          "a": 10,
+          "b": 0,
+          "c": 0,
+          "d": 0,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 0,
+          "estimate": 0.0,
+          "losing_old": 0.0,
+          "improving_failures": null,
+          "churn": 0.0,
+          "missing_bounds": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            -0.3548049878517842,
+            0.3548049878517842
+          ],
+          "patient_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "macro": 0.15,
+      "leave_one_workflow_out": {
+        "MedAgentBench-v2/task8": 0.18,
+        "MedAgentBench-v3/task11": 0.16,
+        "MedAgentBench-v3/task6": 0.18,
+        "MedAgentBench/task1": 0.18,
+        "MedAgentBench/task7": 0.02,
+        "MedAgentBench/task8": 0.18
+      }
+    },
+    "G2": {
+      "a": 29,
+      "b": 0,
+      "c": 0,
+      "d": 30,
+      "N": 59,
+      "total": 60,
+      "missing": 1,
+      "net_cases": 0,
+      "estimate": 0.0,
+      "losing_old": 0.0,
+      "improving_failures": 0.0,
+      "churn": 0.0,
+      "missing_bounds": [
+        -0.016666666666666666,
+        0.016666666666666666
+      ],
+      "ci95": [
+        -0.07158053430605994,
+        0.07158053430605994
+      ],
+      "patient_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "per_workflow": {
+        "MedAgentBench-v2/task2": {
+          "a": 1,
+          "b": 0,
+          "c": 0,
+          "d": 8,
+          "N": 9,
+          "total": 10,
+          "missing": 1,
+          "net_cases": 0,
+          "estimate": 0.0,
+          "losing_old": 0.0,
+          "improving_failures": 0.0,
+          "churn": 0.0,
+          "missing_bounds": [
+            -0.1,
+            0.1
+          ],
+          "ci95": [
+            -0.38546650780560354,
+            0.38546650780560354
+          ],
+          "patient_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "MedAgentBench-v3/task3": {
+          "a": 5,
+          "b": 0,
+          "c": 0,
+          "d": 5,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 0,
+          "estimate": 0.0,
+          "losing_old": 0.0,
+          "improving_failures": 0.0,
+          "churn": 0.0,
+          "missing_bounds": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            -0.3548049878517842,
+            0.3548049878517842
+          ],
+          "patient_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "MedAgentBench-v3/task5": {
+          "a": 6,
+          "b": 0,
+          "c": 0,
+          "d": 4,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 0,
+          "estimate": 0.0,
+          "losing_old": 0.0,
+          "improving_failures": 0.0,
+          "churn": 0.0,
+          "missing_bounds": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            -0.3548049878517842,
+            0.3548049878517842
+          ],
+          "patient_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "MedAgentBench/task3": {
+          "a": 10,
+          "b": 0,
+          "c": 0,
+          "d": 0,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 0,
+          "estimate": 0.0,
+          "losing_old": 0.0,
+          "improving_failures": null,
+          "churn": 0.0,
+          "missing_bounds": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            -0.3548049878517842,
+            0.3548049878517842
+          ],
+          "patient_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "MedAgentBench/task5": {
+          "a": 7,
+          "b": 0,
+          "c": 0,
+          "d": 3,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 0,
+          "estimate": 0.0,
+          "losing_old": 0.0,
+          "improving_failures": 0.0,
+          "churn": 0.0,
+          "missing_bounds": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            -0.3548049878517842,
+            0.3548049878517842
+          ],
+          "patient_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "MedAgentBench/task9": {
+          "a": 0,
+          "b": 0,
+          "c": 0,
+          "d": 10,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 0,
+          "estimate": 0.0,
+          "losing_old": null,
+          "improving_failures": 0.0,
+          "churn": 0.0,
+          "missing_bounds": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            -0.3548049878517842,
+            0.3548049878517842
+          ],
+          "patient_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "macro": 0.0,
+      "leave_one_workflow_out": {
+        "MedAgentBench-v2/task2": 0.0,
+        "MedAgentBench-v3/task3": 0.0,
+        "MedAgentBench-v3/task5": 0.0,
+        "MedAgentBench/task3": 0.0,
+        "MedAgentBench/task5": 0.0,
+        "MedAgentBench/task9": 0.0
+      }
+    },
+    "F1": {
+      "a": 46,
+      "b": 0,
+      "c": 0,
+      "d": 14,
+      "N": 60,
+      "total": 60,
+      "missing": 0,
+      "net_cases": 0,
+      "estimate": 0.0,
+      "losing_old": 0.0,
+      "improving_failures": 0.0,
+      "churn": 0.0,
+      "missing_bounds": [
+        0.0,
+        0.0
+      ],
+      "ci95": [
+        -0.07043056879850479,
+        0.07043056879850479
+      ],
+      "patient_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "per_workflow": {
+        "MedAgentBench-v2/task8": {
+          "a": 3,
+          "b": 0,
+          "c": 0,
+          "d": 7,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 0,
+          "estimate": 0.0,
+          "losing_old": 0.0,
+          "improving_failures": 0.0,
+          "churn": 0.0,
+          "missing_bounds": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            -0.3548049878517842,
+            0.3548049878517842
+          ],
+          "patient_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "MedAgentBench-v3/task11": {
+          "a": 7,
+          "b": 0,
+          "c": 0,
+          "d": 3,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 0,
+          "estimate": 0.0,
+          "losing_old": 0.0,
+          "improving_failures": 0.0,
+          "churn": 0.0,
+          "missing_bounds": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            -0.3548049878517842,
+            0.3548049878517842
+          ],
+          "patient_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "MedAgentBench-v3/task6": {
+          "a": 8,
+          "b": 0,
+          "c": 0,
+          "d": 2,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 0,
+          "estimate": 0.0,
+          "losing_old": 0.0,
+          "improving_failures": 0.0,
+          "churn": 0.0,
+          "missing_bounds": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            -0.3548049878517842,
+            0.3548049878517842
+          ],
+          "patient_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "MedAgentBench/task1": {
+          "a": 10,
+          "b": 0,
+          "c": 0,
+          "d": 0,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 0,
+          "estimate": 0.0,
+          "losing_old": 0.0,
+          "improving_failures": null,
+          "churn": 0.0,
+          "missing_bounds": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            -0.3548049878517842,
+            0.3548049878517842
+          ],
+          "patient_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "MedAgentBench/task7": {
+          "a": 8,
+          "b": 0,
+          "c": 0,
+          "d": 2,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 0,
+          "estimate": 0.0,
+          "losing_old": 0.0,
+          "improving_failures": 0.0,
+          "churn": 0.0,
+          "missing_bounds": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            -0.3548049878517842,
+            0.3548049878517842
+          ],
+          "patient_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "MedAgentBench/task8": {
+          "a": 10,
+          "b": 0,
+          "c": 0,
+          "d": 0,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 0,
+          "estimate": 0.0,
+          "losing_old": 0.0,
+          "improving_failures": null,
+          "churn": 0.0,
+          "missing_bounds": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            -0.3548049878517842,
+            0.3548049878517842
+          ],
+          "patient_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "macro": 0.0,
+      "leave_one_workflow_out": {
+        "MedAgentBench-v2/task8": 0.0,
+        "MedAgentBench-v3/task11": 0.0,
+        "MedAgentBench-v3/task6": 0.0,
+        "MedAgentBench/task1": 0.0,
+        "MedAgentBench/task7": 0.0,
+        "MedAgentBench/task8": 0.0
+      }
+    },
+    "FWT": {
+      "a": 28,
+      "b": 0,
+      "c": 1,
+      "d": 31,
+      "N": 60,
+      "total": 60,
+      "missing": 0,
+      "net_cases": 1,
+      "estimate": 0.016666666666666666,
+      "losing_old": 0.0,
+      "improving_failures": 0.03125,
+      "churn": 0.016666666666666666,
+      "missing_bounds": [
+        0.016666666666666666,
+        0.016666666666666666
+      ],
+      "ci95": [
+        -0.07022094440265507,
+        0.1017027839547066
+      ],
+      "patient_bootstrap95": [
+        0.0,
+        0.05357142857142857
+      ],
+      "per_workflow": {
+        "MedAgentBench-v2/task2": {
+          "a": 1,
+          "b": 0,
+          "c": 0,
+          "d": 9,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 0,
+          "estimate": 0.0,
+          "losing_old": 0.0,
+          "improving_failures": 0.0,
+          "churn": 0.0,
+          "missing_bounds": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            -0.3548049878517842,
+            0.3548049878517842
+          ],
+          "patient_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "MedAgentBench-v3/task3": {
+          "a": 5,
+          "b": 0,
+          "c": 0,
+          "d": 5,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 0,
+          "estimate": 0.0,
+          "losing_old": 0.0,
+          "improving_failures": 0.0,
+          "churn": 0.0,
+          "missing_bounds": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            -0.3548049878517842,
+            0.3548049878517842
+          ],
+          "patient_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "MedAgentBench-v3/task5": {
+          "a": 5,
+          "b": 0,
+          "c": 1,
+          "d": 4,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 1,
+          "estimate": 0.1,
+          "losing_old": 0.0,
+          "improving_failures": 0.2,
+          "churn": 0.1,
+          "missing_bounds": [
+            0.1,
+            0.1
+          ],
+          "ci95": [
+            -0.353547900428297,
+            0.4906361059554523
+          ],
+          "patient_bootstrap95": [
+            0.0,
+            0.3
+          ]
+        },
+        "MedAgentBench/task3": {
+          "a": 10,
+          "b": 0,
+          "c": 0,
+          "d": 0,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 0,
+          "estimate": 0.0,
+          "losing_old": 0.0,
+          "improving_failures": null,
+          "churn": 0.0,
+          "missing_bounds": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            -0.3548049878517842,
+            0.3548049878517842
+          ],
+          "patient_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "MedAgentBench/task5": {
+          "a": 7,
+          "b": 0,
+          "c": 0,
+          "d": 3,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 0,
+          "estimate": 0.0,
+          "losing_old": 0.0,
+          "improving_failures": 0.0,
+          "churn": 0.0,
+          "missing_bounds": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            -0.3548049878517842,
+            0.3548049878517842
+          ],
+          "patient_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "MedAgentBench/task9": {
+          "a": 0,
+          "b": 0,
+          "c": 0,
+          "d": 10,
+          "N": 10,
+          "total": 10,
+          "missing": 0,
+          "net_cases": 0,
+          "estimate": 0.0,
+          "losing_old": null,
+          "improving_failures": 0.0,
+          "churn": 0.0,
+          "missing_bounds": [
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            -0.3548049878517842,
+            0.3548049878517842
+          ],
+          "patient_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "macro": 0.016666666666666666,
+      "leave_one_workflow_out": {
+        "MedAgentBench-v2/task2": 0.02,
+        "MedAgentBench-v3/task3": 0.02,
+        "MedAgentBench-v3/task5": 0.0,
+        "MedAgentBench/task3": 0.02,
+        "MedAgentBench/task5": 0.02,
+        "MedAgentBench/task9": 0.02
+      }
+    }
+  },
+  "triple_valid": 60,
+  "acquired": 10,
+  "lost_of_acquired": 0,
+  "G2_improved_workflows": 0,
+  "screen_acquisition": false,
+  "screen_retention": false
+}
