@@ -1,0 +1,36 @@
+{
+  "scope": "post-hoc frozen T1 midpoint",
+  "pairs": {
+    "C1-M1": {
+      "N": 60,
+      "missing": 0,
+      "lost": 0,
+      "gained": 0,
+      "net_forgetting": 0.0
+    },
+    "M1-C2": {
+      "N": 60,
+      "missing": 0,
+      "lost": 0,
+      "gained": 0,
+      "net_forgetting": 0.0
+    },
+    "C1-C2": {
+      "N": 60,
+      "missing": 0,
+      "lost": 0,
+      "gained": 0,
+      "net_forgetting": 0.0
+    }
+  },
+  "triple_valid": 60,
+  "lost_then_recovered": 0,
+  "lost_and_still_lost": 0,
+  "first_lost_after_midpoint": 0,
+  "success_by_checkpoint": {
+    "C1": 46,
+    "M1": 46,
+    "C2": 46
+  },
+  "elapsed_seconds_approx": 446
+}

@@ -1,0 +1,63 @@
+{
+  "denominator": "Raw attempts include retries. Batch counts use the trainer retry resolution and the saved solver job keys. Each affected batch row had negative advantage.",
+  "rounds": [
+    {
+      "round": 1,
+      "stage": 1,
+      "raw_attempts": 1338,
+      "raw_grader_errors": 0,
+      "raw_tool_network_errors": 0,
+      "solver_batch_size": 626,
+      "batch_grader_errors": 0,
+      "batch_tool_network_errors": 0,
+      "affected_batch_rows_by_workflow": {}
+    },
+    {
+      "round": 2,
+      "stage": 1,
+      "raw_attempts": 1383,
+      "raw_grader_errors": 1,
+      "raw_tool_network_errors": 0,
+      "solver_batch_size": 568,
+      "batch_grader_errors": 1,
+      "batch_tool_network_errors": 0,
+      "affected_batch_rows_by_workflow": {
+        "MedAgentBench-v2/task8": 1
+      }
+    },
+    {
+      "round": 3,
+      "stage": 2,
+      "raw_attempts": 1241,
+      "raw_grader_errors": 20,
+      "raw_tool_network_errors": 1,
+      "solver_batch_size": 296,
+      "batch_grader_errors": 4,
+      "batch_tool_network_errors": 0,
+      "affected_batch_rows_by_workflow": {
+        "MedAgentBench-v2/task2": 4
+      },
+      "skill_confirmation_recorded": {
+        "workflow": "MedAgentBench-v2/task2",
+        "old_success": 1,
+        "new_success": 2,
+        "lost": 0,
+        "gained": 1,
+        "grader_errors": 2
+      }
+    },
+    {
+      "round": 4,
+      "stage": 2,
+      "raw_attempts": 1321,
+      "raw_grader_errors": 19,
+      "raw_tool_network_errors": 0,
+      "solver_batch_size": 250,
+      "batch_grader_errors": 6,
+      "batch_tool_network_errors": 0,
+      "affected_batch_rows_by_workflow": {
+        "MedAgentBench-v2/task2": 6
+      }
+    }
+  ]
+}
